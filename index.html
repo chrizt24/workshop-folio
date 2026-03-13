@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHRISTINE Web Folio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="bg"></canvas>
+
+  <div id="content">
+    <!-- your folio content goes here in Block 05 -->
+    <!-- LEFT: floating identity block -->
+    <div class="identity">
+
+    <div class="identity-top">
+        <span class="label">Portfolio</span>
+        <h1>My NAMEee</h1>                      <!-- ← -->
+        <div class="rule"></div>
+        <p class="discipline">Masters of Animation,<br>Games & Interactivity</p>
+    </div>
+
+    <p class="bio">One or two sentences about what you make.</p>  <!-- ← -->
+
+    <nav class="links">
+        <a href="#">Work <span>↗</span></a>            <!-- ← add your URL -->
+        <a href="#">Instagram <span>↗</span></a>
+        <a href="mailto:[email protected]">Contact <span>↗</span></a>
+    </nav>
+
+    </div>
+
+    <!-- RIGHT: floating project cards -->
+    <div class="projects">
+
+    <div class="project-card">
+        <div class="project-img">
+        <img src="/images/images.jfif" alt="Project 01">         <!-- ← filename e.g. project1.jpg -->
+        </div>
+        <div class="project-info">
+        <div>
+            <span class="label">Project 01</span>
+            <p class="project-title">Project Title</p>   <!-- ← -->
+        </div>
+        <span class="arrow">↗</span>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-img">
+        <img src="" alt="Project 02">         <!-- ← -->
+        </div>
+        <div class="project-info">
+        <div>
+            <span class="label">Project 02</span>
+            <p class="project-title">Project Title</p>   <!-- ← -->
+        </div>
+        <span class="arrow">↗</span>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-img">
+        <img src="" alt="Project 03">         <!-- ← -->
+        </div>
+        <div class="project-info">
+        <div>
+            <span class="label">Project 03</span>
+            <p class="project-title">Project Title</p>   <!-- ← -->
+        </div>
+        <span class="arrow">↗</span>
+        </div>
+    </div>
+
+    </div>
+     
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="scene.js"></script>
+
+</body>
+</html>

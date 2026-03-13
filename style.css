@@ -1,0 +1,153 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0a0a0a;                   /* ← background colour */
+  color: #f0f0f0;                        /* ← text colour */
+  font-family: 'Courier New', monospace; /* ← font */
+  overflow: hidden;
+}
+
+/* Canvas fills the full screen behind everything */
+#bg {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 0;
+}
+
+/* Content layer sits above the canvas */
+#content {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;                  /* lets mouse drag/zoom pass through to 3D */
+}
+
+#content a,
+#content .project-card {
+  pointer-events: auto;                  /* re-enable clicks on links and cards */
+}
+
+/* ── IDENTITY BLOCK (left, floating) ─────────── */
+.identity {
+  position: absolute;
+  left: 2.5rem;                          /* ← distance from left edge */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 200px;                          /* ← panel width */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.55rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #4ec94e;                        /* ← accent colour */
+  margin-bottom: 0.6rem;
+}
+
+h1 {
+  font-size: 1.6rem;                     /* ← name size */
+  font-weight: 700;
+  color: #f0f0f0;
+  line-height: 1.0;
+  letter-spacing: -0.5px;
+}
+
+.rule {
+  width: 20px;
+  height: 1px;
+  background: #4ec94e;                   /* ← accent colour */
+  margin: 0.8rem 0;
+}
+
+.discipline {
+  font-size: 0.55rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #444;
+  line-height: 1.9;
+}
+
+.bio {
+  font-size: 0.7rem;
+  color: #555;
+  line-height: 1.75;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.links a {
+  font-size: 0.62rem;
+  color: #777;
+  text-decoration: none;
+  letter-spacing: 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1a1a1a;
+  padding-bottom: 0.4rem;
+  transition: color 0.2s;
+}
+
+.links a:last-child { border-bottom: none; }
+.links a:hover { color: #f0f0f0; }
+.links a span { color: #4ec94e; }        /* ← arrow colour */
+
+/* ── PROJECT CARDS (right, floating) ─────────── */
+.projects {
+  position: absolute;
+  right: 2.5rem;                         /* ← distance from right edge */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 220px;                          /* ← card width */
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.project-card {
+  border: 1px solid #1e1e1e;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.project-card:hover { border-color: #4ec94e; }
+
+.project-img {
+  width: 100%;
+  height: 100px;                          /* ← image height */
+  background: #111;
+  overflow: hidden;
+}
+
+.project-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-info {
+  padding: 0.5rem 0.7rem;
+  background: #0d0d0d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-title {
+  font-size: 0.7rem;
+  color: #888;
+  margin-top: 0.1rem;
+}
+
+.arrow { color: #4ec94e; font-size: 0.7rem; }
